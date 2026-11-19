@@ -1,0 +1,90 @@
+How to Run Docker Image in MacOS
+
+
+###. Ubuntu bash
+
+brew install docker
+
+Brew install colima
+
+Colima start
+
+docker run -it ubuntu bash
+
+apt update
+
+apt install git
+
+git clone https://github.com/dylanaraps/neofetch.git
+
+Cd neofetch
+
+find /var -name "*.log"
+
+
+apt-get install neofetch
+
+
+
+###. Kali
+
+
+brew install docker
+
+Brew install colima
+
+Colima start
+
+docker run --rm -it kalilinux/kali-rolling:latest /bin/bash
+
+apt-get update
+
+apt-get install fastfetch
+
+Fastfetch
+
+
+
+
+###. NGINX
+
+Brew install nginx
+
+brew services start nginx
+
+
+
+
+
+### mysql
+
+Brew install mysql
+
+ - brew services stop mysql
+ - brew install mysql@8.4
+ - brew services start mysql@8.4
+ - brew services stop mysql@8.4
+ - brew services start mysql
+
+ - mysql_secure_installation
+
+mysql -u root
+
+
+
+
+
+
+
+### Cask container
+
+brew install --cask container
+
+container system start
+
+  - brew trust --formula hashicorp/tap/terraform
+  - brew trust --formula mongodb/brew/mongodb-community mongodb/brew/mongodb-database-tools
+
+container run -it kalilinux/kali-rolling /bin/bash
+
+brew install --cask container-ps
